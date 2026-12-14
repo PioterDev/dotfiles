@@ -11,6 +11,7 @@
 	can = commit --amend --no-edit
 	r = rebase
 	ri = rebase -i
+	rc = rebase --continue
 	ch = checkout
 	cb = checkout -b
 	dH = diff HEAD~1 HEAD
@@ -19,7 +20,9 @@
 	sh = stash
 	shp = stash pop
 	shs = stash show
-	logn = log -n
+	shsp = stash show -p
+	l = log
+	ln = log -n
 	l1 = log -n 1
 [rerere]
 	enabled = true
